@@ -1,0 +1,10 @@
+# Sample messages for ScamShield (one per line)
+# Lines starting with # are ignored
+
+Congratulations! You have won Rs 10,00,000. Claim at http://win-now.xyz/prize
+URGENT: Your SBI account will be blocked. Share OTP at http://sbi-verify.top/login
+Dear customer, your KYC expires today. Update now: https://bit.ly/kyc-update-now
+Hi, your Amazon order OD123 has shipped. Track in the Amazon app.
+Mom, I'm at school. Can you pick me up at 4?
+Please complete UPI collect request of Rs 2500 from unknown@ybl immediately
+Your package will arrive tomorrow between 2-4pm. - Local Courier
